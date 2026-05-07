@@ -1,7 +1,6 @@
-# 🚀 PI SWEEP PREMIUM V5 (Final Edition)
+# 🚀 PI BOT SWEEP  V5
 
-PI SWEEP V5 adalah software desktop otomatis (Portable .exe) yang dirancang untuk memindahkan (sweep) saldo Pi Network secara instan. Bot ini sudah **Pre-Configured**, artinya Anda tidak perlu menginstall Python, tidak perlu setting Token Telegram, dan tidak perlu setting server API. 
-
+PI BOT SWEEP V5 adalah software desktop otomatis (Portable .exe) yang dirancang untuk memindahkan (sweep) saldo Pi Network secara instan. Bot ini sudah **Pre-Configured**,
 **Semuanya sudah siap pakai!**
 
 ---
@@ -14,11 +13,9 @@ Silakan unduh software melalui tautan resmi di bawah ini:
 ---
 
 ## ✨ Kenapa Harus Pakai V5?
-- **📦 Tanpa Instalasi:** Langsung jalankan file `.exe`, tidak perlu install Python atau library tambahan.
-- **⚡ Plug & Play:** Token Bot, Chat ID, dan Konfigurasi Server sudah tertanam secara internal.
+- **📦 Tanpa Instalasi:** Langsung jalankan file `.exe`, library tambahan.
 - **🖥️ GUI Modern:** Antarmuka yang bersih, mudah digunakan, dan ringan.
 - **📅 Smart Scheduler:** Atur jadwal otomatis untuk melakukan sweep saldo.
-- **📱 Notifikasi Telegram:** Laporan transaksi masuk secara otomatis ke sistem notifikasi kami.
 - **🌐 Network:** Support Mainnet & Testnet secara stabil.
 
 ---
